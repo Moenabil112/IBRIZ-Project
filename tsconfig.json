@@ -30,5 +30,16 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules",
+    "dist",
+    ".next",
+    ".wrangler",
+    ".sites-runtime",
+    ".openai",
+    "worker",
+    "db",
+    "drizzle",
+    "examples"
+  ]
 }

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">IBRIZ institutional colour plate</title>
+  <desc id="desc">Eight brand colours for IBRIZ Financial Technology.</desc>
+  <rect width="1400" height="820" fill="#F4F0E7"/>
+  <text x="90" y="100" fill="#071A24" font-family="Manrope,Arial,sans-serif" font-size="54" font-weight="750">IBRIZ COLOR PLATE</text>
+  <text x="92" y="146" fill="#6C7A80" font-family="Manrope,Arial,sans-serif" font-size="24" letter-spacing="4">SAUDI INSTITUTIONAL MODERNISM</text>
+  <g font-family="Manrope,Arial,sans-serif">
+    <g transform="translate(90 220)"><rect width="280" height="210" rx="22" fill="#071A24"/><text x="22" y="250" fill="#071A24" font-size="25" font-weight="700">Obsidian Navy</text><text x="22" y="282" fill="#6C7A80" font-size="22">#071A24</text></g>
+    <g transform="translate(400 220)"><rect width="280" height="210" rx="22" fill="#0B2B36"/><text x="22" y="250" fill="#071A24" font-size="25" font-weight="700">Midnight Ledger</text><text x="22" y="282" fill="#6C7A80" font-size="22">#0B2B36</text></g>
+    <g transform="translate(710 220)"><rect width="280" height="210" rx="22" fill="#C9A45C"/><text x="22" y="250" fill="#071A24" font-size="25" font-weight="700">Champagne Gold</text><text x="22" y="282" fill="#6C7A80" font-size="22">#C9A45C</text></g>
+    <g transform="translate(1020 220)"><rect width="280" height="210" rx="22" fill="#E2C889"/><text x="22" y="250" fill="#071A24" font-size="25" font-weight="700">Brushed Gold</text><text x="22" y="282" fill="#6C7A80" font-size="22">#E2C889</text></g>
+    <g transform="translate(90 560)"><rect width="280" height="120" rx="22" fill="#0B6B57"/><text x="22" y="160" fill="#071A24" font-size="25" font-weight="700">Saudi Emerald</text><text x="22" y="192" fill="#6C7A80" font-size="22">#0B6B57</text></g>
+    <g transform="translate(400 560)"><rect width="280" height="120" rx="22" fill="#F4F0E7" stroke="#D7C9B2" stroke-width="3"/><text x="22" y="160" fill="#071A24" font-size="25" font-weight="700">Pearl Ivory</text><text x="22" y="192" fill="#6C7A80" font-size="22">#F4F0E7</text></g>
+    <g transform="translate(710 560)"><rect width="280" height="120" rx="22" fill="#D7C9B2"/><text x="22" y="160" fill="#071A24" font-size="25" font-weight="700">Warm Sand</text><text x="22" y="192" fill="#6C7A80" font-size="22">#D7C9B2</text></g>
+    <g transform="translate(1020 560)"><rect width="280" height="120" rx="22" fill="#6C7A80"/><text x="22" y="160" fill="#071A24" font-size="25" font-weight="700">Institutional Slate</text><text x="22" y="192" fill="#6C7A80" font-size="22">#6C7A80</text></g>
+  </g>
+</svg>

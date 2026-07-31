@@ -1,4 +1,4 @@
-import { access, cp, mkdir, rm } from "node:fs/promises";
+import { access, cp, mkdir, rm, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import type { Plugin } from "vite";
 
@@ -32,8 +32,14 @@ export function sites(): Plugin {
       await rm(outputDirectory, { recursive: true, force: true });
       await mkdir(outputDirectory, { recursive: true });
 
+      // The control plane injects `.openai/hosting.json` (binding names for
+      // D1/R2). When it is absent — fresh checkouts, CI — emit an empty
+      // manifest so the packaged artifact stays valid without those bindings.
+      const packagedHosting = resolve(outputDirectory, "hosting.json");
       if (await exists(hostingConfig)) {
-        await cp(hostingConfig, resolve(outputDirectory, "hosting.json"));
+        await cp(hostingConfig, packagedHosting);
+      } else {
+        await writeFile(packagedHosting, "{}\n");
       }
       if (await exists(drizzleSource)) {
         await cp(drizzleSource, resolve(outputDirectory, "drizzle"), {

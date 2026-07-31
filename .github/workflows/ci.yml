@@ -9,7 +9,9 @@ permissions:
   contents: read
 
 jobs:
-  build:
+  # Required merge gate: the native Vercel/Next.js production path.
+  vercel:
+    name: Vercel-native build and test
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -19,5 +21,23 @@ jobs:
           node-version: 22.13.0
           cache: npm
       - run: npm ci
-      - run: npm run build
+      - run: npm run lint
       - run: npm test
+      - run: npm run build
+      - run: npm run test:vercel-smoke
+
+  # Compatibility gate: the preserved Cloudflare/Vinext Worker path.
+  # Kept separate so it never alters the native Vercel output above.
+  cloudflare-compat:
+    name: Cloudflare/Vinext compatibility
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.13.0
+          cache: npm
+      - run: npm ci
+      - run: npm run build:cloudflare
+      - run: npm run test:cloudflare

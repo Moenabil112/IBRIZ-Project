@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">IBRIZ Financial Technology primary lockup</title>
+  <desc id="desc">The IBRIZ Allocated Portal symbol with the English wordmark on an Obsidian Navy background.</desc>
+  <rect width="1200" height="320" rx="28" fill="#071A24"/>
+  <g transform="translate(46 28) scale(.82)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M72 274V130C72 70 111 30 160 30s88 40 88 100v144" stroke="#C9A45C" stroke-width="18"/>
+      <path d="M72 274h176" stroke="#C9A45C" stroke-width="18"/>
+      <path d="M111 160h98" stroke="#C9A45C" stroke-width="8" opacity=".48"/>
+    </g>
+    <path d="M134 92h52l10 18v116l-10 18h-52l-10-18V110z" fill="#C9A45C"/>
+    <path d="M145 116h30v104h-30z" fill="#071A24" opacity=".2"/>
+    <circle cx="108" cy="160" r="11" fill="#0B6B57" stroke="#F4F0E7" stroke-width="4"/>
+    <circle cx="212" cy="160" r="11" fill="#0B6B57" stroke="#F4F0E7" stroke-width="4"/>
+  </g>
+  <text x="340" y="158" fill="#F4F0E7" font-family="Manrope,Arial,sans-serif" font-size="104" font-weight="750" letter-spacing="8">IBRIZ</text>
+  <text x="348" y="221" fill="#C9A45C" font-family="Manrope,Arial,sans-serif" font-size="31" font-weight="650" letter-spacing="9">FINANCIAL TECHNOLOGY</text>
+  <path d="M348 251h710" stroke="#C9A45C" stroke-width="3" opacity=".55"/>
+</svg>

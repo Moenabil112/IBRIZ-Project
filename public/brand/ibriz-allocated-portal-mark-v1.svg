@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">IBRIZ Allocated Portal mark</title>
+  <desc id="desc">A Saudi architectural portal protecting a central gold ingot and two custody ledger nodes.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72 274V130C72 70 111 30 160 30s88 40 88 100v144" stroke="#C9A45C" stroke-width="18"/>
+    <path d="M72 274h176" stroke="#C9A45C" stroke-width="18"/>
+    <path d="M111 160h98" stroke="#C9A45C" stroke-width="8" opacity=".48"/>
+  </g>
+  <path d="M134 92h52l10 18v116l-10 18h-52l-10-18V110z" fill="#C9A45C"/>
+  <path d="M145 116h30v104h-30z" fill="#071A24" opacity=".2"/>
+  <circle cx="108" cy="160" r="11" fill="#0B6B57" stroke="#F4F0E7" stroke-width="4"/>
+  <circle cx="212" cy="160" r="11" fill="#0B6B57" stroke="#F4F0E7" stroke-width="4"/>
+</svg>

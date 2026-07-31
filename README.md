@@ -17,10 +17,20 @@ The application is B2B institutional material. It does not represent a retail to
 ## Technology
 
 - React 19
-- Next.js 16 compatibility surface through Vinext
-- Vite 8
-- Cloudflare Worker output
+- Next.js 16 (App Router)
 - Local font packages: Manrope, IBM Plex Sans and Noto Kufi Arabic
+
+### Deployment targets
+
+The application supports two build targets, kept deliberately separate:
+
+- **Native Next.js (default, Vercel)** — `npm run build` runs `next build` and
+  produces a provider-neutral Next.js build. It does not depend on
+  `.openai/hosting.json`, Wrangler, Cloudflare bindings, D1 or R2, and builds
+  from a fresh clone where `.openai/` is absent.
+- **Cloudflare/Vinext (optional, preserved)** — `npm run build:cloudflare`
+  produces the Vinext/Cloudflare Worker artifact via Vite 8, the Cloudflare Vite
+  plugin and Wrangler. Use the `:cloudflare` scripts for that path.
 
 ## Run locally
 
@@ -28,14 +38,24 @@ Prerequisites: Node.js `>=22.13.0`.
 
 ```bash
 npm ci
-npm run dev
+npm run dev            # native Next.js dev server
 ```
 
-Production validation:
+Validation:
 
 ```bash
-npm run build
-npm test
+npm run lint
+npm test               # native content and asset-integrity tests
+npm run build          # native Next.js production build
+npm run test:vercel-smoke   # HTTP smoke test against `next start`
+```
+
+Cloudflare compatibility path:
+
+```bash
+npm run dev:cloudflare
+npm run build:cloudflare
+npm run test:cloudflare
 ```
 
 ## Main source
